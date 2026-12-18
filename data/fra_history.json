@@ -1,5 +1,14 @@
 [
   {
+    "timestamp": "2026-12-18T13:30:04+00:00",
+    "date": "2026-12-18",
+    "session": "afternoon",
+    "fra_1x4": 3.933,
+    "fra_3x6": 4.025,
+    "fra_6x9": 4.15,
+    "fra_9x12": 4.2
+  },
+  {
     "timestamp": "2026-12-17T19:35:14+00:00",
     "date": "2026-12-17",
     "session": "afternoon",
